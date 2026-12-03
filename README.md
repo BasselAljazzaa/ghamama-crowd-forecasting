@@ -5,6 +5,8 @@ Our team's solution and full working notes for the Kaggle competition
 
 📓 **Kaggle notebook (method, charts and results):** [kaggle.com/code/baselaljazza/ghamama-crowd-forecasting-the-prayer-clock-method](https://www.kaggle.com/code/baselaljazza/ghamama-crowd-forecasting-the-prayer-clock-method)
 
+📝 **Solution write-up (Kaggle discussion):** [kaggle.com/competitions/MDA-Ethical-AI-KAUST-Academy/discussion/764555](https://www.kaggle.com/competitions/MDA-Ethical-AI-KAUST-Academy/discussion/764555)
+
 🔗 **LinkedIn:** [linkedin.com/in/basel-aljazza](https://www.linkedin.com/in/basel-aljazza)
 
 🏁 **Results:** best public score **0.696** (about 30% below the organizers' reference) · final private rank **71**, up **57** places.
@@ -113,6 +115,7 @@ The ideas and the decisions are ours. AI coding assistants (Claude) helped write
 
 **محتويات المستودع:**
 - مجلد `solution`: الكود النهائي، ويعيد بناء الملفين المختارين بالضبط.
+- [شرح الحل في نقاشات المسابقة](https://www.kaggle.com/competitions/MDA-Ethical-AI-KAUST-Academy/discussion/764555).
 - الملف `notebooks/ghamama_kaggle.ipynb`: دفتر يشغّل الحل على Kaggle. [افتحه على Kaggle](https://www.kaggle.com/code/baselaljazza/ghamama-crowd-forecasting-the-prayer-clock-method).
 - الملف `docs/experiments_tried.xlsx`: كل فكرة جربناها، ونتيجتها، والدرس منها.
 - مجلد `research`: أرشيف العمل، فيه سكربتات التجارب وسجل كل الرفعات.
