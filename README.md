@@ -1,7 +1,11 @@
 # Crowd forecasting at Masjid Al-Ghamama
 
 Our team's solution and full working notes for the Kaggle competition
-[MDA Ethical AI – KAUST Academy](https://www.kaggle.com/competitions/MDA-Ethical-AI-KAUST-Academy).
+[Madinah Ethical AI Competition](https://www.kaggle.com/competitions/MDA-Ethical-AI-KAUST-Academy) (KAUST Academy).
+
+📓 **Kaggle notebook (method, charts and results):** [kaggle.com/code/baselaljazza/ghamama-crowd-forecasting-the-prayer-clock-method](https://www.kaggle.com/code/baselaljazza/ghamama-crowd-forecasting-the-prayer-clock-method)
+
+🏁 **Results:** best public score **0.696** (about 30% below the organizers' reference) · final private rank **71**, up **57** places.
 
 The task is to fill the gaps in per-minute people counts from 13 CCTV cameras on the plaza around Masjid Al-Ghamama in Madinah, about 500 m from the Prophet's Mosque.
 
@@ -13,7 +17,7 @@ The task is to fill the gaps in per-minute people counts from 13 CCTV cameras on
 | folder | content |
 |---|---|
 | `solution/` | The code that rebuilds our two selected submissions, byte for byte, from `train.csv` and `test.csv` alone. Start here. |
-| `notebooks/ghamama_kaggle.ipynb` | A notebook that runs the solution on Kaggle (or locally), checks the result and plots the data around the prayers. |
+| `notebooks/ghamama_kaggle.ipynb` | A notebook that runs the solution on Kaggle (or locally), checks the result and plots the data around the prayers. [Open it on Kaggle](https://www.kaggle.com/code/baselaljazza/ghamama-crowd-forecasting-the-prayer-clock-method). |
 | `docs/experiments_tried.xlsx` | Every idea we tried, with its board score and the lesson (Arabic). It also has every upload with its logged note. |
 | `docs/SITE_NOTES.md` | Notes on the plaza layout and the camera poles, used to group the cameras. |
 | `research/` | The working archive: about 240 experiment scripts, the upload log with every decision rule, and the code of a from-scratch re-analysis. It is kept for reference and is not meant to run as is (see `research/README.md`). |
@@ -107,6 +111,6 @@ The ideas and the decisions are ours. AI coding assistants (Claude) helped write
 
 **محتويات المستودع:**
 - مجلد `solution`: الكود النهائي، ويعيد بناء الملفين المختارين بالضبط.
-- الملف `notebooks/ghamama_kaggle.ipynb`: دفتر يشغّل الحل على Kaggle.
+- الملف `notebooks/ghamama_kaggle.ipynb`: دفتر يشغّل الحل على Kaggle. [افتحه على Kaggle](https://www.kaggle.com/code/baselaljazza/ghamama-crowd-forecasting-the-prayer-clock-method).
 - الملف `docs/experiments_tried.xlsx`: كل فكرة جربناها، ونتيجتها، والدرس منها.
 - مجلد `research`: أرشيف العمل، فيه سكربتات التجارب وسجل كل الرفعات.
