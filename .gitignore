@@ -1,0 +1,11 @@
+# competition data: download it from the competition page, never commit it
+*.csv
+!solution/expected/*.csv
+!research/prediction_log.csv
+# build outputs
+solution/output/
+solution/work/
+solution/cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
