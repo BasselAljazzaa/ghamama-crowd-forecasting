@@ -5,6 +5,8 @@ Our team's solution and full working notes for the Kaggle competition
 
 📓 **Kaggle notebook (method, charts and results):** [kaggle.com/code/baselaljazza/ghamama-crowd-forecasting-the-prayer-clock-method](https://www.kaggle.com/code/baselaljazza/ghamama-crowd-forecasting-the-prayer-clock-method)
 
+🔗 **LinkedIn:** [linkedin.com/in/basel-aljazza](https://www.linkedin.com/in/basel-aljazza)
+
 🏁 **Results:** best public score **0.696** (about 30% below the organizers' reference) · final private rank **71**, up **57** places.
 
 The task is to fill the gaps in per-minute people counts from 13 CCTV cameras on the plaza around Masjid Al-Ghamama in Madinah, about 500 m from the Prophet's Mosque.
